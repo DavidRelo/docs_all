@@ -1,3 +1,6 @@
+---
+date: "2026-12-25"
+---
 import MediaMsgBodyDescriptionEn from '/core_products/zim/en/snippets/MediaMsgBodyDescriptionEn.mdx'
 import MultiMsgBodyDescriptionEn from '/core_products/zim/en/snippets/MultiMsgBodyDescriptionEn.mdx'
 import CombinedMsgBodyDescriptionEn from '/core_products/zim/en/snippets/CombinedMsgBodyDescriptionEn.mdx'
@@ -15,6 +18,12 @@ After the user sends a message to one-on-one chat, group chat, or room successfu
 The supported message types for this callback are text messages, image messages, file messages, audio messages, video messages, and custom messages. command messages and barrage messages are not supported.
 
 </Warning>
+
+<Note title="Note">
+In ZIM Android SDK 3.4.0 and later, the sender can skip [Callback on message sent](/zim-server/callbacks/message-sent) for an individual message. Keep this callback enabled if your server uses it to save messages.
+
+Contact ZEGOCLOUD Technical Support to enable this feature. For details, see [Skip server callbacks for individual messages](/zim-android/guides/messaging/skip-server-callbacks).
+</Note>
 
 ## Callback request
 

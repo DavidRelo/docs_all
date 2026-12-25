@@ -1,3 +1,6 @@
+---
+date: "2026-12-25"
+---
 import MediaMsgBodyDescriptionZh from '/core_products/zim/zh/snippets/MediaMsgBodyDescriptionZh.mdx'
 import MultiMsgBodyDescriptionZh from '/core_products/zim/zh/snippets/MultiMsgBodyDescriptionZh.mdx'
 import CombinedMsgBodyDescriptionZh from '/core_products/zim/zh/snippets/CombinedMsgBodyDescriptionZh.mdx'
@@ -15,6 +18,12 @@ import CombinedMsgBodyDescriptionZh from '/core_products/zim/zh/snippets/Combine
 此回调支持的消息类型为文本消息、图片消息、文件消息、音频消息、视频消息、自定义消息，不支持信令消息、弹幕消息。 
 </Warning>
 
+
+<Note title="说明">
+自 ZIM Android SDK 3.4.0 起，发送方可在发送单条消息时跳过发送后回调。如果业务后台依赖此回调保存消息，请保留此回调。
+
+使用前请联系 ZEGO 技术支持开通此功能，详情请参考[按消息跳过服务端回调](/zim-android/guides/messaging/skip-server-callbacks)。
+</Note>
 
 ## 回调说明
 
